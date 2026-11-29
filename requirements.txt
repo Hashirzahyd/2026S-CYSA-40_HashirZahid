@@ -1,0 +1,16 @@
+# Requirements for the OOP Lab Repository (Java)
+# This project has no runtime dependencies beyond the JDK.
+
+# Language / runtime
+JDK >= 17            # developed and tested with JDK 21
+
+# Build tool (only needed for `mvn compile` and `mvn test`)
+Apache Maven >= 3.8
+
+# Test library (downloaded automatically by Maven, see pom.xml)
+JUnit Jupiter 5.10.2
+
+# Quick start
+#   mvn test                                          run the 23 unit tests
+#   mvn compile                                       compile src/
+#   java -cp target/classes com.hashir.oop.Main       run the demo

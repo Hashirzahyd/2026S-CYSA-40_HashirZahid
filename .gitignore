@@ -1,0 +1,28 @@
+# Compiled Java
+*.class
+out/
+target/
+build/
+
+# Packaged files
+*.jar
+*.war
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Files generated when running the Week07/Week08 lab programs
+Result.csv
+abc.txt
